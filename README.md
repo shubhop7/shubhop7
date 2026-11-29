@@ -1,7 +1,7 @@
 <div align="center">
   
   <!-- Banner Image (apni image ka link daal dena) -->
-  <img src="YOUR_IMAGE_URL_HERE" width="100%" alt="Shubham Kushwaha Banner" />
+  <img src="file_0000000077e4820abf95a7b7a841055b.png" width="70%" alt="Shubham Kushwaha Banner" />
   
   <br><br>
 

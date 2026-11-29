@@ -57,13 +57,13 @@
   <h2>📊 GitHub Stats</h2>
   
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&hide_border=true" height="160" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical&hide_border=true" height="160" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shubhop7&theme=radical&hide_border=true" height="160" />
 
   <br><br>
 
   <!-- Footer -->
   <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=yellow" alt="Profile Views" />
   
-  <p>⭐️ From <a href="https://github.com/YOUR_USERNAME">Shubham Kushwaha</a></p>
+  <p>⭐️ From <a href="https://github.com/shubhop7">Shubham Kushwaha</a></p>
 
 </div>
